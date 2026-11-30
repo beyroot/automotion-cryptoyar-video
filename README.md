@@ -52,3 +52,13 @@
 - نمودارهای آموزشی برچسب «نمودار نمایشی» دارند. عدد واقعی بازار فقط در «نبض بازار» و با ذکر منبع می‌آید.
 - پایان هر ویدیو: CTA کامنتی («بنویس تحلیل») و بعد لوگو موشن. کلمهٔ کلیدی در `config.json` ← `brand.keyword` است.
 - رنگ‌ها، کارت‌ها و چیدمان از `insta-motion/src/story-kit.tsx` و لوگو موشن از `launch-film/src/kit.tsx` گرفته شده تا با ریل‌های دستی یکدست باشد.
+
+## امنیت / Security
+
+گزارش آسیب‌پذیری را به‌صورت خصوصی بفرستید و برای مسائل امنیتی Issue عمومی باز نکنید.
+
+See [SECURITY.md](SECURITY.md) for supported versions, GitHub Security Advisories, response timelines (acknowledgement within 48 hours, initial assessment within 7 days), scope, safe harbor, and contact details.
+
+YouTube and Instagram credentials must be stored only as GitHub Actions secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_USER_ID`, `IG_ACCESS_TOKEN`). Use `.env.example` as the local template and never commit a real `.env`.
+
+Note: the original setup notes in this README recommended a **private** repository for automated publishing. This repository is currently **public**. Do not place tokens, refresh tokens, or unpublished private media in the tree. A review of visibility and of anything already committed under `clips/` is recommended before relying on automated publish.
