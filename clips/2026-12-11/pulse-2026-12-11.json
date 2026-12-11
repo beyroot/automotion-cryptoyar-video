@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "slot": 2,
+  "id": "pulse-2026-12-11",
+  "title": "نبض بازار، ۲۰ آذر",
+  "seconds": 31.5,
+  "file": "clips/2026-12-11/pulse-2026-12-11.mp4",
+  "cover": "clips/2026-12-11/pulse-2026-12-11.jpg",
+  "caption": "نبض بازار، ۲۰ آذر\n\nنبض بازار در ۲۰ آذر: BTC -2.2% · ETH -0.9% · SOL -4.4% · BNB -1.0% · XRP -2.6%\nمنبع قیمت: CoinGecko\n\nتحلیل بازار، توی تلگرام: @Cryptoyar_ai_bot\nاین محتوا آموزشی است و توصیهٔ مالی نیست.\n\n#کریپتویار #یار_معامله_گر #CryptoYar #نبض_بازار #آموزش_کریپتو #ارز_دیجیتال #بیت_کوین #ترید",
+  "tags": [
+    "#کریپتویار",
+    "#یار_معامله_گر",
+    "#CryptoYar",
+    "#نبض_بازار",
+    "#آموزش_کریپتو",
+    "#ارز_دیجیتال",
+    "#بیت_کوین",
+    "#ترید"
+  ],
+  "results": {
+    "youtube": {
+      "error": "YouTube token: {\"error\":\"invalid_client\",\"error_description\":\"The OAuth client was not found.\"}"
+    },
+    "instagram": {
+      "skipped": "کلیدهای اینستاگرام تنظیم نشده"
+    }
+  }
+}
