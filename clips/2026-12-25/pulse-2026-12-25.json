@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "slot": 2,
+  "id": "pulse-2026-12-25",
+  "title": "نبض بازار، ۴ دی",
+  "seconds": 31.5,
+  "file": "clips/2026-12-25/pulse-2026-12-25.mp4",
+  "cover": "clips/2026-12-25/pulse-2026-12-25.jpg",
+  "caption": "نبض بازار، ۴ دی\n\nنبض بازار در ۴ دی: BTC +4.6% · ETH +2.8% · SOL +3.7% · BNB +2.1% · XRP +5.1%\nمنبع قیمت: CoinGecko\n\nتحلیل بازار، توی تلگرام: @Cryptoyar_ai_bot\nاین محتوا آموزشی است و توصیهٔ مالی نیست.\n\n#کریپتویار #یار_معامله_گر #CryptoYar #نبض_بازار #آموزش_کریپتو #ارز_دیجیتال #بیت_کوین #ترید",
+  "tags": [
+    "#کریپتویار",
+    "#یار_معامله_گر",
+    "#CryptoYar",
+    "#نبض_بازار",
+    "#آموزش_کریپتو",
+    "#ارز_دیجیتال",
+    "#بیت_کوین",
+    "#ترید"
+  ],
+  "results": {
+    "youtube": {
+      "error": "YouTube token: {\"error\":\"invalid_client\",\"error_description\":\"The OAuth client was not found.\"}"
+    },
+    "instagram": {
+      "skipped": "کلیدهای اینستاگرام تنظیم نشده"
+    }
+  }
+}
