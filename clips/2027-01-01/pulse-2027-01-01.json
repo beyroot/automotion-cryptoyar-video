@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "slot": 2,
+  "id": "pulse-2027-01-01",
+  "title": "نبض بازار، ۱۱ دی",
+  "seconds": 31.5,
+  "file": "clips/2027-01-01/pulse-2027-01-01.mp4",
+  "cover": "clips/2027-01-01/pulse-2027-01-01.jpg",
+  "caption": "نبض بازار، ۱۱ دی\n\nنبض بازار در ۱۱ دی: BTC -1.4% · ETH +0.3% · SOL -1.1% · BNB -0.1% · XRP -2.5%\nمنبع قیمت: CoinGecko\n\nتحلیل بازار، توی تلگرام: @Cryptoyar_ai_bot\nاین محتوا آموزشی است و توصیهٔ مالی نیست.\n\n#کریپتویار #یار_معامله_گر #CryptoYar #نبض_بازار #آموزش_کریپتو #ارز_دیجیتال #بیت_کوین #ترید",
+  "tags": [
+    "#کریپتویار",
+    "#یار_معامله_گر",
+    "#CryptoYar",
+    "#نبض_بازار",
+    "#آموزش_کریپتو",
+    "#ارز_دیجیتال",
+    "#بیت_کوین",
+    "#ترید"
+  ],
+  "results": {
+    "youtube": {
+      "error": "YouTube token: {\"error\":\"invalid_client\",\"error_description\":\"The OAuth client was not found.\"}"
+    },
+    "instagram": {
+      "skipped": "کلیدهای اینستاگرام تنظیم نشده"
+    }
+  }
+}
